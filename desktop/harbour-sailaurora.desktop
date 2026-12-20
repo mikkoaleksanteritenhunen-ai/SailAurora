@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+
+Name=Sail Aurora
+Name[fi]=Sail Aurora
+
+Icon=harbour-sailaurora
+Exec=harbour-sailaurora
+
+Comment=Aurora and space weather for Sailfish OS
+Comment[fi]=Revontulet ja avaruussää Sailfish OS:lle
